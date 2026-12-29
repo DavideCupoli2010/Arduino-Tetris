@@ -2,6 +2,8 @@
 
 A classic Tetris clone implemented in C++ for Arduino using the **VGAX** library for VGA video output and chiptune audio generation.
 
+Demonstration video: https://www.youtube.com/shorts/cbLL6wUEB5Y?feature=share
+
 ## Features
 
 * **Classic Gameplay**: Complete 10x20 grid with all 7 standard tetrominoes (O, I, J, L, S, Z, T), clockwise rotation with wall-kick collision detection, and line-clearing mechanics.
